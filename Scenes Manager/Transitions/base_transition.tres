@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PackedTransition" format=3 uid="uid://b05c1mu17k2p0"]
+
+[ext_resource type="PackedScene" uid="uid://uxt5n5ltkiik" path="res://addons/Scenes Manager/Transitions/base_tansition.tscn" id="1_m112m"]
+[ext_resource type="Script" uid="uid://dhsr20peggcay" path="res://addons/Scenes Manager/Scripts/packed_transition.gd" id="2_tl34d"]
+
+[resource]
+script = ExtResource("2_tl34d")
+scene = ExtResource("1_m112m")
+metadata/_custom_type_script = "uid://dhsr20peggcay"
